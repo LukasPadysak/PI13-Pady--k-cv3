@@ -1,0 +1,49 @@
+Futbal;Pondelok;A101;jan.novak@gmail.com
+Basketbal;Utorok;A102;peter.svoboda@gmail.com
+Volejbal;Streda;A103;martin.horvath@gmail.com
+Plavanie;Stvrtok;B201;tomas.kovac@gmail.com
+Behanie;Piatok;B202;lukas.varga@gmail.com
+Kreslenie;Pondelok;C101;marek.balaz@gmail.com
+Malovanie;Utorok;C102;ondrej.kral@gmail.com
+Socharstvo;Streda;C103;david.urban@gmail.com
+Fotografia;Stvrtok;D201;filip.toth@gmail.com
+Hudba;Piatok;D202;adam.benko@gmail.com
+Gitara;Pondelok;E101;michal.hudak@gmail.com
+Klavir;Utorok;E102;juraj.polak@gmail.com
+Spev;Streda;E103;robert.cerny@gmail.com
+Programovanie;Stvrtok;F201;pavol.simko@gmail.com
+Robotika;Piatok;F202;erik.fedor@gmail.com
+Python;Pondelok;G101;milan.duda@gmail.com
+Java;Utorok;G102;patrik.kuchar@gmail.com
+Web Design;Streda;G103;radoslav.sabo@gmail.com
+Matematika;Stvrtok;H201;denis.fabian@gmail.com
+Fyzika;Piatok;H202;igor.zeman@gmail.com
+Chemia;Pondelok;I101;roman.kucera@gmail.com
+Biologia;Utorok;I102;stanislav.kolar@gmail.com
+Historia;Streda;I103;brano.kmet@gmail.com
+Geografia;Stvrtok;J201;viktor.gajdos@gmail.com
+Anglictina;Piatok;J202;dominik.slota@gmail.com
+Nemcina;Pondelok;K101;samuel.bielik@gmail.com
+Francuzstina;Utorok;K102;kristian.konecny@gmail.com
+Spanielcina;Streda;K103;matej.hruby@gmail.com
+Turistika;Stvrtok;L201;oliver.kralik@gmail.com
+Cyklistika;Piatok;L202;sebastian.pavlik@gmail.com
+Sach;Pondelok;M101;daniel.richter@gmail.com
+Logika;Utorok;M102;karol.hlinka@gmail.com
+Debatny klub;Streda;M103;norbert.valach@gmail.com
+Herectvo;Stvrtok;N201;lubos.krajci@gmail.com
+Tanec;Piatok;N202;rasto.urbanek@gmail.com
+Joga;Pondelok;O101;jozef.cisar@gmail.com
+Fitness;Utorok;O102;miro.nemec@gmail.com
+Box;Streda;O103;vladimir.tesar@gmail.com
+Karate;Stvrtok;P201;anton.golis@gmail.com
+Judo;Piatok;P202;eduard.majer@gmail.com
+Stolny tenis;Pondelok;Q101;boris.kubik@gmail.com
+Tenis;Utorok;Q102;radovan.hruska@gmail.com
+Florbal;Streda;Q103;ivan.gregor@gmail.com
+Hokej;Stvrtok;R201;tibor.halasz@gmail.com
+Floristika;Piatok;R202;ladislav.filo@gmail.com
+Varenie;Pondelok;S101;rene.marko@gmail.com
+Pecenie;Utorok;S102;kamil.sykora@gmail.com
+Zahradkarstvo;Streda;S103;marian.paska@gmail.com
+Rucne prace;Stvrtok;T201;stefan.vitek@gmail.com
